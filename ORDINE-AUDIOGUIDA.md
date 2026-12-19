@@ -16,9 +16,11 @@ Titoli ricavati a vista dalle miniature, tranne le opere presenti nell'app: da c
 - **Sala 11 – L'espressione del colore**: 1. Ritratto di donna in blu su fondo rosso · 2. Ritratto maschile su fondo rosso · 3. Il seminatore
 - **Sala 12 – Un ultimo pensiero**: 1. **Fiori di mandorlo** [APP]
 
-## Opere dell'app non trovate negli screenshot
-- **Scarpe**: posizione provvisoria dopo La camera da letto (Sala 6 mancante?)
-- **Campo di grano sotto un cielo tempestoso**: posizione provvisoria dopo Radici d'albero
+## Scarpe e Grano tempestoso
+Non compaiono negli screenshot (Sala 6 probabilmente vuota nella guida). Collocate in ordine cronologico:
+- **Scarpe** (Parigi, set-nov 1886): tra Patate (1885) e Autoritratto (1887)
+- **Campo di grano sotto un cielo tempestoso** (Auvers, luglio 1890): prima di Radici d'albero, che il museo considera probabilmente l'ultimo dipinto
 
 ## Ordine attuale nell'app
-Patate, Autoritratto, Ponte, Girasoli, Camera da letto, Scarpe*, Iris, Radici, Grano*, Mandorlo   (* provvisorio)
+Patate, Scarpe, Autoritratto, Ponte, Girasoli, Camera da letto, Iris, Grano tempestoso, Radici, Mandorlo
+Nota: la guida stessa non è rigorosamente cronologica (Girasoli gen 1889 prima di Camera ott 1888; Mandorlo feb 1890 dopo Iris mag 1890). Per le opere della guida ho mantenuto l'ordine della guida.
